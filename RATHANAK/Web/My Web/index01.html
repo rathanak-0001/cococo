@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+
+  <div class="w-full max-w-md bg-[#1a1a2e] rounded-xl overflow-hidden shadow-xl">
+    
+    <!-- Header -->
+    <div class="bg-orange-600 py-4 text-center">
+      <h1 class="text-white text-2xl font-bold">Sign Up</h1>
+    </div>
+
+    <div class="p-6 space-y-5 text-white">
+      <form>
+        <input type="text" placeholder="First Name" value="Chan" class="w-full p-3 bg-[#16213e] border border-gray-600 rounded-lg focus:border-orange-500">
+        <input type="text" placeholder="Last Name" value="Volak" class="w-full p-3 bg-[#16213e] border border-gray-600 rounded-lg focus:border-orange-500">
+        <input type="text" placeholder="Screen Name" value="chanvolak" class="w-full p-3 bg-[#16213e] border border-gray-600 rounded-lg focus:border-orange-500">
+
+        <div class="grid grid-cols-3 gap-3">
+          <select class="p-3 bg-[#16213e] border border-gray-600 rounded-lg"><option>May</option></select>
+          <select class="p-3 bg-[#16213e] border border-gray-600 rounded-lg"><option>5</option></select>
+          <select class="p-3 bg-[#16213e] border border-gray-600 rounded-lg"><option>1985</option></select>
+        </div>
+
+        <div class="flex gap-6">
+          <label><input type="radio" name="gender" checked> Male</label>
+          <label><input type="radio" name="gender"> Female</label>
+        </div>
+
+        <input type="text" placeholder="Country" value="USA" class="w-full p-3 bg-[#16213e] border border-gray-600 rounded-lg">
+        <input type="email" placeholder="E-mail" value="chanvolak@gmail.com" class="w-full p-3 bg-[#16213e] border border-gray-600 rounded-lg">
+        <input type="tel" placeholder="Phone" value="078300838" class="w-full p-3 bg-[#16213e] border border-gray-600 rounded-lg">
+        <input type="password" placeholder="Password" value="12345678" class="w-full p-3 bg-[#16213e] border border-gray-600 rounded-lg">
+        <input type="password" placeholder="Confirm Password" value="12345678" class="w-full p-3 bg-[#16213e] border border-gray-600 rounded-lg">
+
+        <div class="flex items-center gap-2">
+          <input type="checkbox" checked>
+          <span>I agree to the Terms of Use</span>
+        </div>
+
+        <div class="flex gap-3 mt-6">
+          <button class="flex-1 bg-green-600 hover:bg-green-700 py-3 rounded-lg font-medium">Submit</button>
+          <button class="flex-1 bg-blue-600 hover:bg-blue-700 py-3 rounded-lg font-medium">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
